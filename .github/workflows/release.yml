@@ -25,7 +25,7 @@ jobs:
           git add package.json doc/history.md
           git commit -m "Release ${{ github.event.client_payload.tag }}"
       - name: Create Pull Request
-        uses: peter-evans/create-pull-request@v3
+        uses: peter-evans/create-pull-request@v8
         with:
           token: ${{ secrets.PAT_PASSWORD }}
           committer: rom1504bot <rom1504bot@users.noreply.github.com>
