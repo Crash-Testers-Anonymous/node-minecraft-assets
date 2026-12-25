@@ -190,6 +190,13 @@ const data = {
     textureContent: require('./minecraft-assets/data/26.3/texture_content'),
     blocksStates: require('./minecraft-assets/data/26.3/blocks_states'),
     blocksModels: require('./minecraft-assets/data/26.3/blocks_models')
+  },
+  26.4: {
+    blocksTextures: require('./minecraft-assets/data/26.4/blocks_textures'),
+    itemsTextures: require('./minecraft-assets/data/26.4/items_textures'),
+    textureContent: require('./minecraft-assets/data/26.4/texture_content'),
+    blocksStates: require('./minecraft-assets/data/26.4/blocks_states'),
+    blocksModels: require('./minecraft-assets/data/26.4/blocks_models')
   }
 }
 
